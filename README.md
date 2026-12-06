@@ -1,12 +1,19 @@
-- 👋 Hi, I’m Santhosh
-- 👀 I’m interested to work as a Software developer...
-- 🌱 I’m currently learning Java DSA ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me santhosh78871@gmail.com ...
-- 😄 Pronouns: Sandy...
-- ⚡ Fun fact: I am cool...
+# Santhosh S.
 
-<!---
-Santhosh182004/Santhosh182004 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I’m a 2025 Electrical and Electronics Engineering graduate from Nandha Engineering College, Perundurai, pursuing an embedded software developer role. I write Embedded C for the 8051 and PIC16F877A. I use Keil µVision for 8051 projects, HI-TECH C for PIC firmware, and Proteus to inspect circuit behaviour and serial output.
+
+## Final-year project
+
+**Smart Landslide Early Warning System** · My project used a PIC16F887 to collect rainfall, soil moisture, vibration, temperature, and wind readings. A LoRa link carried readings to an ESP8266 receiver for upload to ThingSpeak. The design also included an LCD and buzzer for local alerts.
+
+## Firmware practice
+
+| Area | What I worked on |
+| --- | --- |
+| 8051 digital I/O | Read switches, drove seven-segment and character LCD displays, and controlled a relay through a ULN2803 driver. |
+| PIC16F877A timers and interrupts | Counted timer overflows in interrupt handlers, reloaded Timer1 for complementary outputs, and separated LCD updates from interrupt handling. |
+| ADC and PWM | Converted AN0 readings to decimal text for a serial terminal. In a separate Proteus exercise, varied CCP1 duty cycle at RC2 and inspected the waveform driving an L293D motor-enable input. |
+| UART | Sent text from an Android Bluetooth serial terminal through a Windows COM port to a simulated PIC16F877A. The PIC echoed the received characters to a Proteus Virtual Terminal at 9600 baud. |
+| I²C | Studying how the PIC’s MSSP peripheral generates the bus clock and reports START, STOP, and buffer status for communication with an external EEPROM. |
+
+My earlier software work includes [Java projects](https://github.com/Santhosh182004/javaprojects). You can reach me at [santhosh78871@gmail.com](mailto:santhosh78871@gmail.com).
