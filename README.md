@@ -2,6 +2,8 @@
 
 I’m a 2025 Electrical and Electronics Engineering graduate from Nandha Engineering College, Perundurai, pursuing an embedded software developer role. I write Embedded C for the 8051 and PIC16F877A. I use Keil µVision for 8051 projects, HI-TECH C for PIC firmware, and Proteus to inspect circuit behaviour and serial output.
 
+I like starting with a small, observable question: when I type a character on my phone, what arrives in the PIC receive register, and what does the terminal echo back? That is how I work through a peripheral — follow the signal, check the register and inspect the output.
+
 ## Final-year project
 
 **Smart Landslide Early Warning System** · My project used a PIC16F887 to collect rainfall, soil moisture, vibration, temperature, and wind readings. A LoRa link carried readings to an ESP8266 receiver for upload to ThingSpeak. The design also included an LCD and buzzer for local alerts.
