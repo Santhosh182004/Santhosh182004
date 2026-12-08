@@ -8,6 +8,11 @@ I like starting with a small, observable question: when I type a character on my
 
 **Smart Landslide Early Warning System** · My project used a PIC16F887 to collect rainfall, soil moisture, vibration, temperature, and wind readings. A LoRa link carried readings to an ESP8266 receiver for upload to ThingSpeak. The design also included an LCD and buzzer for local alerts.
 
+## Explore my firmware
+
+- [PIC16F877A UART](https://github.com/Santhosh182004/UART) — eight exercises, from a first terminal echo to ADC telemetry and a Bluetooth serial bridge.
+- [8051 LCD projects](https://github.com/Santhosh182004/8051_Interfacing_with_LCD_Display) — write to a character LCD and select messages with two switches.
+
 ## Firmware practice
 
 | Area | What I worked on |
