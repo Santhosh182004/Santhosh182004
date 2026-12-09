@@ -12,6 +12,9 @@ I like starting with a small, observable question: when I type a character on my
 
 - [PIC16F877A UART](https://github.com/Santhosh182004/UART) — eight exercises, from a first terminal echo to ADC telemetry and a Bluetooth serial bridge.
 - [8051 LCD projects](https://github.com/Santhosh182004/8051_Interfacing_with_LCD_Display) — write to a character LCD and select messages with two switches.
+- [8051 digital I/O](https://github.com/Santhosh182004/8051) — twelve Keil exercises covering switch inputs, port writes and walking LED patterns.
+- [8051 relay control](https://github.com/Santhosh182004/8051-Interfacing-with-relay) — follow a switch input through the firmware to a relay output.
+- [PIC16F877A GPIO](https://github.com/Santhosh182004/PIC-16) — six exercises, including a documented RC1 LED fix that changes one TRIS direction bit.
 
 ## Firmware practice
 
