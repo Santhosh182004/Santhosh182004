@@ -1,6 +1,13 @@
 # Embedded firmware collections
 
-89 task folders across 20 repositories. Each task links its firmware and circuit. Where a recording was matched to the task, its README includes the historical Proteus output.
+94 archive tasks across 24 collections, plus dedicated four-way traffic and phone-to-PIC project repositories. Each task links its firmware and circuit. Where a recording was matched to the task, its README includes the historical Proteus output.
+
+## Featured projects
+
+- [Four-way traffic light](https://github.com/Santhosh182004/Four-Way-Traffic-Light)
+- [Water-level indicator and pump controller](https://github.com/Santhosh182004/PIC16-Application-Projects)
+- [Traffic light with LCD, LEDs and seven-segment countdown](https://github.com/Santhosh182004/Traffic_light_project)
+- [Phone-to-PIC Bluetooth UART](https://github.com/Santhosh182004/Mobile-Bluetooth-to-PIC)
 
 ## 8051
 
@@ -30,3 +37,6 @@
 - [Timer2](https://github.com/Santhosh182004/PIC16-with-Timer2)
 - [CCP capture](https://github.com/Santhosh182004/PIC16_Capture-CCP)
 - [CCP compare](https://github.com/Santhosh182004/PIC16_Compare-CCP)
+
+- [CCP1 PWM](https://github.com/Santhosh182004/PIC16_PWM-CCP)
+- [PIC16F877A PORTB practice](https://github.com/Santhosh182004/PIC16F877A)
