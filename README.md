@@ -12,6 +12,7 @@ I like starting with a small, observable question: when I type a character on my
 
 - [PIC16F877A UART](https://github.com/Santhosh182004/UART) — eight exercises, from a first terminal echo to ADC telemetry and a Bluetooth serial bridge.
 - [PIC16F877A I²C](https://github.com/Santhosh182004/I2C) — send a one-byte command between two PICs, then show the LED state on a 16×2 LCD.
+- [PIC16F877A SPI](https://github.com/Santhosh182004/SPI) — send text to a second PIC for display on a 16×2 LCD, then use single-byte commands to control two LEDs.
 - [8051 LCD projects](https://github.com/Santhosh182004/8051_Interfacing_with_LCD_Display) — write to a character LCD and select messages with two switches.
 - [8051 digital I/O](https://github.com/Santhosh182004/8051) — twelve Keil exercises covering switch inputs, port writes and walking LED patterns.
 - [8051 relay control](https://github.com/Santhosh182004/8051-Interfacing-with-relay) — follow a switch input through the firmware to a relay output.
@@ -26,5 +27,6 @@ I like starting with a small, observable question: when I type a character on my
 | ADC and PWM | Converted AN0 readings to decimal text for a serial terminal. In a separate Proteus exercise, varied CCP1 duty cycle at RC2 and inspected the waveform driving an L293D motor-enable input. |
 | UART | Sent text from an Android Bluetooth serial terminal through a Windows COM port to a simulated PIC16F877A. The PIC echoed the received characters to a Proteus Virtual Terminal at 9600 baud. |
 | I²C | Configured the MSSP for a 100 kHz bus at 20 MHz. One PIC sends ASCII '1' and '0' to address `0x20`. The other drives RB0 and, in the second exercise, updates a character LCD. |
+| SPI | Configured the MSSP for a 312.5 kHz clock at 20 MHz. I held chip select low for each LCD message and used a separate select pulse for each LED command. |
 
 My earlier software work includes [Java projects](https://github.com/Santhosh182004/javaprojects). You can reach me at [santhosh78871@gmail.com](mailto:santhosh78871@gmail.com).
