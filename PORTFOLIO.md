@@ -1,6 +1,6 @@
 # Embedded firmware collections
 
-94 archive tasks across 24 collections, plus dedicated four-way traffic and phone-to-PIC project repositories. Each task links its firmware and circuit. Where a recording was matched to the task, its README includes the historical Proteus output.
+96 archive tasks across 25 collections, plus dedicated four-way traffic and phone-to-PIC project repositories. Each task links its firmware and circuit. Where a recording was matched to the task, its README includes the historical Proteus output.
 
 ## Featured projects
 
@@ -30,6 +30,7 @@
 ## PIC16F877A peripherals
 
 - [UART](https://github.com/Santhosh182004/UART)
+- [I²C — PIC-to-PIC LED control and LCD feedback](https://github.com/Santhosh182004/I2C)
 - [ADC](https://github.com/Santhosh182004/PIC16-with-ADC)
 - [External interrupts](https://github.com/Santhosh182004/PIC16-with-Interrupt)
 - [Timer0](https://github.com/Santhosh182004/PIC16-with-Timer0)
